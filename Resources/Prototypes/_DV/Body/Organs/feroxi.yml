@@ -16,8 +16,18 @@
       - Pill
       - Crayon
       - Paper
+      - Fruit
+      - Vegetable
+      - Bread
   - type: Metabolizer
     metabolizerTypes: [ Feroxi, Animal ]
+    groups:
+    - id: Food
+      rateModifier: 0.5 # half effectiveness on regular food
+    - id: Drink
+      rateModifier: 2
+    - id: Meat
+      rateModifier: 1.5
   - type: SolutionContainerManager
     solutions:
       stomach:
