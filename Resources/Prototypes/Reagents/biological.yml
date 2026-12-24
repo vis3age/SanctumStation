@@ -230,6 +230,20 @@
     collection: FootstepBlood
     params:
       volume: 6
+  metabolisms:
+    Food:
+      effects:
+      - !type:SatiateHunger
+        factor: 1.5
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Feroxi ]
+      - !type:SatiateHunger
+        factor: 1.0
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Feroxi ]
+          inverted: true
 
 - type: reagent
   id: Vomit

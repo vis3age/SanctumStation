@@ -151533,6 +151533,13 @@ entities:
     - type: Transform
       parent: 2
       pos: -7.5,-33.5
+- proto: SpawnPointPsychologist
+  entities:
+  - uid: 29351
+    components:
+    - type: Transform
+      parent: 2
+      pos: -6.5,-33.5
 - proto: SpawnPointPassenger
   entities:
   - uid: 22117
